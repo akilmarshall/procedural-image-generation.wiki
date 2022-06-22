@@ -133,3 +133,80 @@ The `$CORNER$` algorithm takes 4 steps:
 <img src=https://imgur.com/IRQ4Ppm.png/>
 </p>
 <p align = "center">Expanded description of the CORNER algorithm</p>
+
+### Edge Expansion
+
+Considering a fragment member how can it's edge's be expanded?
+
+```math
+   \mathcal{F}=
+   \begin{bmatrix}
+   & & & &\\ & a & b & c & \\ & d & e & f & \\ & h & i & j & \\ & & & &
+   \end{bmatrix}
+```
+
+Considering a fragment member is `$D_4$` (symmetry group of the square) any
+algorithm written to expand a specific edge can be transformed into an
+equivalent algorithm for another edge. There for all expansion algorithms
+described will be described for a single edge only.
+
+
+I propose 3 algorithms, 2 of which are mirrored for computing the edge expansion
+of
+
+```math
+\begin{bmatrix}
+t_0 \\ t_1 \\ t_2
+\end{bmatrix}
+
+```
+
+`$CENTERX$` and `$CORNERX$` (and it's mirror).
+
+#### CENTERX
+
+```math
+CENTERX
+\langle
+\begin{bmatrix}
+    t_0 \\ t_1 \\ t_2
+\end{bmatrix}
+\rangle=
+\begin{bmatrix}
+    B=\mathcal{N}(t_0, 0)\cap\mathcal{N}(a, 1)\\
+    A=\mathcal{N}(t_1, 0) \\ 
+    C=\mathcal{N}(t_2, 0)\cap\mathcal{N}(a, 3)
+\end{bmatrix}
+```
+
+#### CORNERX
+
+```math
+CORNERX
+\langle
+\begin{bmatrix}
+    t_0 \\ t_1 \\ t_2
+\end{bmatrix}
+\rangle
+=
+\begin{bmatrix}
+    A=\mathcal{N}(t_0, 0) \\
+    B=\mathcal{N}(t_1, 0)\cap\mathcal{N}(a, 3) \\
+    C=\mathcal{N}(t_2, 0)\cap\mathcal{N}(b, 3)
+\end{bmatrix}
+```
+
+```math
+\overline{CORNERX}
+\langle
+\begin{bmatrix}
+    t_0 \\ t_1 \\ t_2
+\end{bmatrix}
+\rangle
+=
+\begin{bmatrix}
+C=\mathcal{N}(t_0, 0)\cap\mathcal{N}(b, 1) \\
+B=\mathcal{N}(t_1, 0)\cap\mathcal{N}(a, 1) \\
+A=\mathcal{N}(t_2, 0)
+\end{bmatrix}
+```
