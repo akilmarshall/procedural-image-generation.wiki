@@ -49,7 +49,10 @@ The `$CENTER$` algorithm takes two steps:
    `$\mathcal{N}(c, 3)\cap\mathcal{N}(d, 2)$` respectively
     1. select `$\{e, f, g, h\}$` from `$\{E, F, G, H\}$` respectively.
 
-![Expanded description of the CENTER algorithm](https://imgur.com/3a8AQ2M.png)
+<p align="center">
+<img src=https://imgur.com/3a8AQ2M.png/>
+</p>
+<p align = "center">Expanded description of the CENTER algorithm</p>
 
 #### SIDE
 
@@ -61,7 +64,6 @@ Fix `$(1, 0)$` in `$\mathcal{F}$` with `$t_i$`
 & t_i  &   \\  &  &   \\   &   &  
 \end{bmatrix}
 ```
-
 
 The `$SIDE$` algorithm expands a fragment of the form `$\mathcal{F}_{(1, 0, t)}$`
 (or any of its symmetries, `$(0, 1), (2, 1), (1, 2)$`).
@@ -87,7 +89,10 @@ The `$SIDE$` algorithm takes three steps:
    `$\mathcal{N}(f, 0)\cap\mathcal{N}(e, 2)$` respectively
     1. select `$\{h, g\}$` from `$\{H, G\}$` respectively.
 
-![Expanded description of the SIDE algorithm](https://imgur.com/9pCNOWH.png)
+<p align="center">
+<img src=https://imgur.com/9pCNOWH.png/>
+</p>
+<p align = "center">Expanded description of the SIDE algorithm</p>
 
 #### CORNER
 
@@ -124,4 +129,7 @@ The `$CORNER$` algorithm takes 4 steps:
    `$\mathcal{N}(b, 3)\cap\mathcal{N}(e, 2)$` respectively
     1. select `$\{f, g, h\}$` from `$\{F, G, H\}$` respectively.
 
-![Expanded description of the CORNER algorithm](https://imgur.com/IRQ4Ppm.png)
+<p align="center">
+<img src=https://imgur.com/IRQ4Ppm.png/>
+</p>
+<p align = "center">Expanded description of the CORNER algorithm</p>
