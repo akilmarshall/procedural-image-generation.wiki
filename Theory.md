@@ -21,15 +21,17 @@ Each image `$\mathbb{I}$` also has an associated **neighbor** function,
 ```
 
 <p align="center">
-<img src=https://imgur.com/8reI0hs.png alt="Example of the neighbor function" width="300"/>
+<img src=https://imgur.com/8reI0hs.png width="300"/>
 </p>
+<p align = "center">Example of the neighbor function</p>
 
 that takes a tile and a direction and returns a list of the tiles seen adjacent
 in the specified direction `$\{0, 1, 2, 3\}$`.
 
 <p align="center">
-<img src=https://imgur.com/9MSJKR7.png alt="Neighbor directions" width="200"/>
+<img src=https://imgur.com/9MSJKR7.png  width="200"/>
 </p>
+<p align = "center">Neighbor directions</p>
 
 Together `$(\mathbb{I}, \mathbb{T}, \mathcal{N})$` can be called
 **tiled image statistics** (TIS).
