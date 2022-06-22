@@ -4,6 +4,7 @@ also known as a **tile set**.
 <p align="center">
 <img src=https://imgur.com/suCdR2N.png alt="A tile sheet generates an image" width="500" align="middle"/>
 </p>
+<p align = "center">The tile set `$\mathcal{I}$` "generates" the image `$\mathcal{T}$`</p>
 
 `$\mathbb{T}$` denotes the tile sheet of `$\mathbb{I}$`,
 
