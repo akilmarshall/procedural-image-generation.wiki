@@ -1,4 +1,10 @@
-* Introduction
-* Theory
-* Procedures
-  * sub item?
+* [Introduction](https://github.com/akilmarshall/procedural-image-generation/wiki#introduction)
+* [Theory](https://github.com/akilmarshall/procedural-image-generation/wiki/Theory)
+* [Procedures](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures)
+  * [Fragment](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures#fragment)
+    * [CENTER algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures#center)
+    * [SIDE algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures#side)
+    * [CORNER algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures#corner)
+  * [Edge Expansion](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures#edge-expansion)
+    * [CENTERX algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures#centerx)
+    * [CORNERX algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures#cornerx)
