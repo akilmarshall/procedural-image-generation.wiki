@@ -1,3 +1,4 @@
+* [Home](https://github.com/akilmarshall/procedural-image-generation/wiki)
 * [Introduction](https://github.com/akilmarshall/procedural-image-generation/wiki#introduction)
 * [Theory](https://github.com/akilmarshall/procedural-image-generation/wiki/Theory)
 * [Procedures](https://github.com/akilmarshall/procedural-image-generation/wiki/Procedures)
