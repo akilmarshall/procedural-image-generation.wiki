@@ -136,7 +136,7 @@ The `$CORNER$` algorithm takes 4 steps:
 
 ### Edge Expansion
 
-Considering a fragment member how can it's edge's be expanded?
+Considering a fragment member how can it's edge's be expanded? Or how can a set of compatible edges be computed given a fragment member?
 
 ```math
    \mathcal{F}=
