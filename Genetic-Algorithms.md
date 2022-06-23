@@ -3,7 +3,7 @@ I believe that GA maybe an applicable technique for procedural image generation 
 conformity to a particular neighbor functions.
 
 ```math
-\text{Individual}=\mathcal{M}_{n\times m}(\mathbb{Z})
+\text{Individual}=\mathcal{M}_{n\times m}(\mathbb{T})
 ```
 
 
