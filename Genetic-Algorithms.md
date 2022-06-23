@@ -7,4 +7,8 @@ Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitn
 \mathcal{Fit}(\text{I})=\sum_{i, j}^{n, m}{\mathbb{C}_{\mathcal{N}}(I_{i, j})}
 ```
 
+```math
+
+```
+
 "reproduction" or some kind of combinatorial operation between two or more images can take many forms and at the time of writing none of which feel natural and I expect to test many different varieties.
