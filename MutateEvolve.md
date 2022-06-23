@@ -14,6 +14,10 @@ This algorithm experimentally fails to improve a population, for example a popul
 <p align="center">
 <img src=https://imgur.com/xG00yhe.png alt=""/>
 </p>
+<p align = "center">golden line denotes maximum fitness</p>
+
+Obviously the algorithm does not work, average fitness falls to `$\approx0$` rapidly and then stays there forever.
+Primarily I believe this is due to the algorithm having little stability with respect to the individuals that are culled and with the new individuals that are accepted into the population.
 
 ## Variations
 How can MutateEvolve be tweaked or modified in order improve its performance (either increase fitness scores, or decrease time required to maximize fitness). 
