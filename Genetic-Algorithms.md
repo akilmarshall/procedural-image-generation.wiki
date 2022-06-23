@@ -11,10 +11,10 @@ Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitn
 
 ```math
 \begin{align*}
-\mathbb{C}_\mathcal{N}(t) &= \{1 \text{if} t\in \mathcal{N}(t, 0) \text{ else } 0\} + \\
-&= \{1 \text{ if } t\in \mathcal{N}(t, 1) \text{ else } 0\} + \\
-&= \{1 \text{ if } t\in \mathcal{N}(t, 2) \text{ else } 0\} + \\
-&= \{1 \text{ if } t\in \mathcal{N}(t, 3) \text{ else } 0\} + \\
+\mathbb{C}_\mathcal{N}(t_{i, j}) &= \{1 \text{ if } t_{i + 1, j}\in \mathcal{N}(t, 0) \text{ else } 0\} + \\
+&= \{1 \text{ if } t_{i, j - 1}\in \mathcal{N}(t, 1) \text{ else } 0\} + \\
+&= \{1 \text{ if } t_{i - 1, j} \in \mathcal{N}(t, 2) \text{ else } 0\} + \\
+&= \{1 \text{ if } t_{i, j + 1} \in \mathcal{N}(t, 3) \text{ else } 0\} + \\
 \end{align*}
 ```
 
