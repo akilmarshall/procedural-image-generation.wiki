@@ -13,3 +13,5 @@
     * [CENTERX algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/CENTERX-algorithm)
     * [CORNERX algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/CORNERX-algorithm)
  * [Genetic Algorithms](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms)
+    * [MutateEvolve](https://github.com/akilmarshall/procedural-image-generation/wiki/MutateEvolve)
+    * [MutateImprove](https://github.com/akilmarshall/procedural-image-generation/wiki/MutateEvolve#mutateimprove)
