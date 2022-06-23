@@ -9,6 +9,12 @@ MutateEvolve is a naive genetic algorithm that attempts to optimize a population
 
 ### Analysis
 
+This algorithm experimentally fails to improve a population, for example a population of 500 5x5 images had their average fitness plotted over 3 consecutive episodes of 100 steps each.
+
+<p align="center">
+<img src= alt=""/>
+</p>
+
 ## Variations
 How can MutateEvolve be tweaked or modified in order improve its performance (either increase fitness scores, or decrease time required to maximize fitness). 
 
