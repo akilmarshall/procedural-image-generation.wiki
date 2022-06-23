@@ -10,5 +10,8 @@ MutateEvolve is a naive genetic algorithm that attempts to optimize a population
 ### Analysis
 
 ## Variations
+How can MutateEvolve be tweaked or modified in order improve its performance (either increase fitness scores, or decrease time required to maximize fitness). 
 
-Instead
+### MutateImprove
+
+In the mutation step select a random position than select the tile that would maximize fitness as that location, other wise choose randomly.
