@@ -12,3 +12,4 @@
   * [Edge Expansion](https://github.com/akilmarshall/procedural-image-generation/wiki/Edge-Expansion)
     * [CENTERX algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/CENTERX-algorithm)
     * [CORNERX algorithm](https://github.com/akilmarshall/procedural-image-generation/wiki/CORNERX-algorithm)
+ * [Genetic Algorithms](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms)
