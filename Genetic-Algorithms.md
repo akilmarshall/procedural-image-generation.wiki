@@ -4,11 +4,13 @@ conformity to a particular neighbor functions.
 
 Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitness function `$\mathcal{Fit}::\text{I}\to\mathbb{R}_{\geq0}$`
 ```math
-\mathcal{Fit}(\text{I})=\sum_{i, j}^{n, m}{\mathbb{C}_{\mathcal{N}}(I_{i, j})}
+\mathcal{Fit}(\text{I})=\sum_{i, j}^{n, m}{\mathbb{C}_{\mathcal{N}}(I_{i, j})}.
 ```
 
-```math
+`$\mathbb{C}$` is the conformity function with respect to some neighbor function `$\mathcal{N}$`, it computes a value in `$\{0, 1, 2, 4\}$` describing how much a tile is accepted by it's neighbors (larger value is better).
 
+```math
+\mathbb{C}_\mathcal{N}=
 ```
 
 "reproduction" or some kind of combinatorial operation between two or more images can take many forms and at the time of writing none of which feel natural and I expect to test many different varieties.
