@@ -10,7 +10,12 @@ Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitn
 `$\mathbb{C}$` is the conformity function with respect to some neighbor function `$\mathcal{N}$`, it computes a value in `$\{0, 1, 2, 4\}$` describing how much a tile is accepted by it's neighbors (larger value is better).
 
 ```math
-\mathbb{C}_\mathcal{N}(\text{I}_{i, j})=
+\begin{align}
+\mathbb{C}_\mathcal{N}(t) &= \{1 \text{if} t\in \mathcal{N}(t, 0) else 0\} + \\
+&= \{1 \text{if} t\in \mathcal{N}(t, 1) else 0\} + \\
+&= \{1 \text{if} t\in \mathcal{N}(t, 2) else 0\} + \\
+&= \{1 \text{if} t\in \mathcal{N}(t, 3) else 0\} + \\
+\end{align}
 ```
 
 "reproduction" or some kind of combinatorial operation between two or more images can take many forms and at the time of writing none of which feel natural and I expect to test many different varieties.
