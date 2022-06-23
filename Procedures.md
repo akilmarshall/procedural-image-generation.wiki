@@ -14,23 +14,3 @@ expansion algorithm.
     t & t & t
    \end{bmatrix}
 ```
-
-#### SIDE
-
-
-
-#### CORNER
-
-
-
-### Edge Expansion
-
-
-
-#### CENTERX
-
-
-```
-
-#### CORNERX
-
