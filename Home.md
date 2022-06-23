@@ -22,7 +22,7 @@ the images should be similar on a local scale to the original image but distinct
 
 development flow.
 
-theory -> pygen -> tiled-image-tool -> ui
+theory -> pygen -> tiled-image-tool -> web ui
 
 ## Pygen
 
@@ -31,3 +31,11 @@ A python module for rapid development and testing/prototyping of ideas.  Additio
 ## tiled-image-tool
 
 A rust code base with both a CLI binary and WASM module compile targets. The goal of the tiled-image-tool (tit) is to realize the theoretical ideas described in this wiki.
+
+## web-ui
+
+I would like to make a tool that allows users to use procedural image generation to advance their own art/creative processes.
+
+node project = react + rust (WASM pack?)
+
+I must do further research into the web architecture as well as designing some kind of front end.
