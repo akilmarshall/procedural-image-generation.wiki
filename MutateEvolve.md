@@ -24,4 +24,7 @@ How can MutateEvolve be tweaked or modified in order improve its performance (ei
 
 ### MutateImprove
 
-In the mutation step select a random position than select the tile that would maximize fitness as that location, other wise choose randomly.
+Modify the mutation step:
+
+1. select a random location
+2. neighboring tiles are forced to conform to the neighbor function
