@@ -9,7 +9,7 @@ Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitn
 
 ### conformity function
 `$\mathbb{C}$` is the conformity function with respect to some neighbor function `$\mathcal{N}$`, it computes a value in `$\{0, 1, 2, 4\}$` describing how much a tile is accepted by it's neighbors (larger value is better).
-
+<p align = "center">indices are on a torus, thus each position has 4 neighbors.</p>
 ```math
 \begin{align*}
 \mathbb{C}_\mathcal{N}(t_{i, j}) =& \{1 \text{ if } t_{i + 1, j}\in \mathcal{N}(t, 0) \text{ else } 0\} + \\
