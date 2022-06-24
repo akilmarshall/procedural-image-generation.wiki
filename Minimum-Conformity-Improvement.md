@@ -67,3 +67,9 @@ Cycles can be detected by looking at a the last m variance measurements, when th
 <img src=https://imgur.com/ky96yOT.png/>
 </p>
 <p align = "center">Fig. 7 Termination of stagnation, max time step set to 100</p>
+
+## TODO
+
+- In the forced conformity step the corners should also be selected if possible.
+
+This is inspired by the CENTER algorithm since the neighbors are first selected. Could the fragment algorithms be used to complete random tiles in an image?
