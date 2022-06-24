@@ -36,6 +36,11 @@ The following are the fitness of some images as they are evolved over time, thes
 </p>
 <p align = "center">Fig. 5 10x10</p>
 
-Notably the images are not approaching the maximum score but the growth exhibited seems promising. Additionally once again theses runs are the best among many that failed to improve.
+Notably the images are not approaching the maximum score but the growth exhibited seems promising. Additionally once again theses runs are the best among many that failed to improve. Figure 1 is an example of a typical run often with a lower asymptote, quick if any growth and then no change.
 
 I defined the maximum timesteps allowed to 50 yet figures (3, 4, 5) do not appear to have grown to their maximum fitness. This seems to imply that this process may be suitable to be used in the context of many individuals that are "evolved" to completion and then used as final products or as input to another algorithm.
+
+
+1. Initialize a population randomly
+2. evolve each individual via minimum conformity to termination
+3. plot fitness evolution
