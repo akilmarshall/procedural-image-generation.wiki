@@ -14,24 +14,24 @@ The following are the fitness of some images as they are evolved over time, thes
 <p align="center">
 <img src=https://imgur.com/hklhunQ.png/>
 </p>
-<p align = "center">5x5</p>
+<p align = "center">Fig. 1 5x5</p>
 
 <p align="center">
 <img src=https://imgur.com/zfrjtig.png/>
 </p>
-<p align = "center">10x10</p>
+<p align = "center">Fig. 2 10x10</p>
 
 <p align="center">
 <img src=https://imgur.com/9MEbCba.png/>
 </p>
-<p align = "center">10x10</p>
+<p align = "center">Fig. 3 10x10</p>
 
 <p align="center">
 <img src=https://imgur.com/9MEbCba.png/>
 </p>
-<p align = "center">10x10</p>
+<p align = "center">Fig. 4 10x10</p>
 
 <p align="center">
 <img src=https://imgur.com/dXEstII.png/>
 </p>
-<p align = "center">10x10</p>
+<p align = "center">Fig. 5 10x10</p>
