@@ -1,1 +1,1 @@
-I propose a procedure to move between an input image and an improved image _quickly_.
+I propose a procedure to move between an input image and an improved image "quickly". Consider an input image `$\text{I}\in\mathbb{M}_{n\times m}(\mathbb{T})$`
