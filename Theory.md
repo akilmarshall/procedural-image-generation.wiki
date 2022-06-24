@@ -35,5 +35,7 @@ in the specified direction `$\{0, 1, 2, 3\}$`.
 </p>
 <p align = "center">Neighbor directions</p>
 
+### Tiled Image Statistics 
+
 Together `$(\mathbb{I}, \mathbb{T}, \mathcal{N})$` can be called
 **tiled image statistics** (TIS).
