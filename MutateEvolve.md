@@ -36,14 +36,3 @@ Modify the mutation step:
 <p align = "center">Slight improvement in fitness decay.</p>
 
 Fitness decays notably slower than the unmodified algorithm, however still tends to 0 over time.
-
-#### Minimum Conformity
-
-Each image has a tile with the "minimum" conformity score. Modify this location instead of a random location during the mutation step.
-
-
-<p align="center">
-<img src=https://imgur.com/368FZPW.png/>
-</p>
-
-Minimum conformity should not be used in an n step process, very quickly a single location is converged upon and the algorithms gets stuck.
