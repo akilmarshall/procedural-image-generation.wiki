@@ -15,4 +15,4 @@
  * [Genetic Algorithms](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms)
     * [MutateEvolve](https://github.com/akilmarshall/procedural-image-generation/wiki/MutateEvolve)
     * [MutateImprove](https://github.com/akilmarshall/procedural-image-generation/wiki/MutateEvolve#mutateimprove)
-  * [Minimum Conformity](https://github.com/akilmarshall/procedural-image-generation/wiki/Minimum-Conformity)
+  * [Minimum Conformity](https://github.com/akilmarshall/procedural-image-generation/wiki/Minimum-Conformity-Improvement)
