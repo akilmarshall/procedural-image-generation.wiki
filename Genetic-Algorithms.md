@@ -9,7 +9,7 @@ Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitn
 
 ### conformity function
 `$\mathbb{C}$` is the conformity function with respect to some neighbor function `$\mathcal{N}$`, it computes a value in `$\{0, 1, 2, 4\}$` describing how much a tile is accepted by it's neighbors (larger value is better).
-<p align = "center">indices are on a torus, thus each position has 4 neighbors.</p>
+
 
 ```math
 \begin{align*}
@@ -19,5 +19,6 @@ Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitn
 & \{1 \text{ if } t_{i, j + 1} \in \mathcal{N}(t, 3) \text{ else } 0\} \\
 \end{align*}
 ```
+<p align = "center">indices are on a torus, thus each position has 4 neighbors.</p>
 
 "reproduction" or some kind of combinatoric operation between two or more images can take many forms and at the time of writing none of which feel natural and I expect to test many different varieties.
