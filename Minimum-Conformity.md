@@ -49,10 +49,21 @@ I defined the maximum timesteps allowed to 50 yet figures (3, 4, 5) do not appea
 
 What does it mean for evolution to terminate under the minimum conformity process?
 
-- Stagnation, the fitness values approach an asymptote and no longer increase and may cycle under the asymptote
+- Stagnation, the fitness values approach an asymptote and no longer change
+- Cycle, the fitness values begin to cycle between a small set of values at the asymptote
 
-How to detect stagnation?
+How to detect?
 
-If the current fitness value appears twice (2 times) in the last `$n$` fitness values STOP.
+Stagnation can be detected by looking at a window of the last `$n$` fitness values and measuring the variance, when it goes to `$0$` the process should be halted.
 
-A single appearance allows the fitness values to dip and recover but two can indicate a pattern. The value of `$n$` is a hyper parameter that will affect the performance of the algorithm.
+Cycles can be detected by looking at a the last m variance measurements, when this goes to zero (constant variance of a cycle) the process should be halted.
+
+<p align="center">
+<img src=https://imgur.com/oPzO1Wa.png/>
+</p>
+<p align = "center">Fig. 6 Termination of a cycle, max time step set to 100</p>
+
+<p align="center">
+<img src=https://imgur.com/ky96yOT.png/>
+</p>
+<p align = "center">Fig. 7 Termination of stagnation, max time step set to 100</p>
