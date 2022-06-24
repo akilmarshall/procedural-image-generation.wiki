@@ -1,0 +1,1 @@
+I propose a procedure to move between an input image and an improved image _quickly_.
