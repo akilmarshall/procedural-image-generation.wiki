@@ -7,6 +7,7 @@ Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitn
 \mathcal{Fit}(\text{I})=\sum_{i, j}^{n, m}{\mathbb{C}_{\mathcal{N}}(I_{i, j})}.
 ```
 
+### conformity function
 `$\mathbb{C}$` is the conformity function with respect to some neighbor function `$\mathcal{N}$`, it computes a value in `$\{0, 1, 2, 4\}$` describing how much a tile is accepted by it's neighbors (larger value is better).
 
 ```math
