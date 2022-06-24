@@ -14,6 +14,8 @@ also known as a **tile set**.
 each tile set `$\mathbb{T}$` contains `$n$` items each denoted `$t_i$` where
 `$1\leq i \leq n$`.
 
+### Neighbor Function
+
 Each image `$\mathbb{I}$` also has an associated **neighbor** function,
 
 ```math
