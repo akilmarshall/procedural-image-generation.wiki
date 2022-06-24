@@ -8,3 +8,8 @@ I propose a procedure to move between an input image and an improved image "quic
 See [here](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms#conformity-function) for a description of the conformity function.
 
 Ideally this algorithm will improve an image into "finished" quality or provide useful input into another algorithm.
+
+<p align="center">
+<img src=https://imgur.com/hklhunQ.png/>
+</p>
+<p align = "center">5x5</p>
