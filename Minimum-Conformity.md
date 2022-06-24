@@ -44,3 +44,15 @@ I defined the maximum timesteps allowed to 50 yet figures (3, 4, 5) do not appea
 1. Initialize a population randomly
 2. evolve each individual via minimum conformity to termination
 3. plot fitness evolution
+
+### Termination
+
+What does it mean for evolution to terminate under the minimum conformity process?
+
+- Stagnation, the fitness values approach an asymptote and no longer increase and may cycle under the asymptote
+
+How to detect stagnation?
+
+If the current fitness value appears twice (2 times) in the last `$n$` fitness values STOP.
+
+A single appearance allows the fitness values to dip and recover but two can indicate a pattern. The value of `$n$` is a hyper parameter that will affect the performance of the algorithm.
