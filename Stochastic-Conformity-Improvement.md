@@ -31,7 +31,7 @@ Degenerate case
 Base case
 
 ```math
-\mathcal{P}(t_{x,y}) = \{\}
+\mathcal{P}(t_{x,y}) = \bigcap_{\mathcal{H}(t_{x, y})} \mathcal{N}(t, d)
 ```
 
 #### case `$|\mathcal{H}(t_{x, y})|=n$`
