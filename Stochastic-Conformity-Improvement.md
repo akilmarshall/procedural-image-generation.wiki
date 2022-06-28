@@ -36,7 +36,7 @@ Base case
 
 #### case `$|\mathcal{H}(t_{x, y})|=n$`
 
-General case. Let `$\bigcap_k=$`
+General case. Let `$\bigcap_n=\bigcap_{\mathcal{H}(t_{x, y})} \mathcal{N}(t, d)$`
 
 ```math
 \mathcal{P}(t_{x,y}) = \{\}
