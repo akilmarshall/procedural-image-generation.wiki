@@ -10,7 +10,7 @@ Stochastic Conformity Improvement (SCI) will instead use two distinct operations
 
 ## expand
 
-Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`. The goal of the expand operation is to identify `$t\in U` such that `$t$` maximizes/minimizes `$0\lt\mathcal{P}(t)\lt |\mathbb{T}|$`
+Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`. The goal of the expand operation is to identify `$t\in U$` such that `$t$` maximizes/minimizes `$\mathcal{P}(t)\in (0, |\mathbb{T}|]$`.
 
 `$U$` can be ordered with the function potential function `$\mathcal{P}(t_{x, y})$`.
 
