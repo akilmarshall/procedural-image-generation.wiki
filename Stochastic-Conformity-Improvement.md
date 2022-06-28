@@ -20,6 +20,20 @@ Stochastic Conformity Improvement (SCI) will instead initialize from a sparse im
 
 Previously it was a natural notion to force conformity from a tile to it's neighborhood; from that tile's neighbor function simply pick new neighbors from the correct pool. However now that each tile location may or may not be defined it is not so obvious.
 
+When a tile is undefined in `$\{0, 1, 2, 3, 4\}$` of it's neighbor's will be defined, let us examine each case:
+
+### 0 Neighbors defined
+
+Nothing should happen the algorithm has no information and shall not make a purely stochastic action.
+
+### 1 Neighbor defined
+
+Set the tile from a stochastic choice from the defined neighbor.
+
+```python
+t = choice(nids(nid, d))
+```
+
 1. begin with a sparse input image `$\text{I}\in\mathbb{M}_{n\times m}(\mathbb{T})$`
 2. select the tile with minimum conformity or halt (all conforming)
 3. force conformity on the tile's neighborhood
