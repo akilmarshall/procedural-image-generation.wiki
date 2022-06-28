@@ -43,11 +43,17 @@ For two neighbors `$(n_a, d_a)$` and `$(n_b, d_b)$` (their id and direction towa
 
 At the time of writing I am unsure which is the better choice to make and thus it is now a hyper parameter.
 
-### 3 Neighbors
+### 3+ Neighbors
 
 For three neighbors `$(n_a, d_a), (n_b, d_b), (n_c, d_c)$` compute the intersection `$\mathcal{N}(n_a, d_a)\cap \mathcal{N}(n_b, d_b)\cap \mathcal{N}(n_c, d_c)$`. If it is non empty define `$t$` randomly from the intersection, otherwise check if the intersection of any two neighbors is nonzero (of the choices pick the the pair with the maximum or minimum choices?) set the excluded neighbor to `$\empty$` and go to 2 Neighbor if no such pair exists choose the neighbor with the (least/most) choices and set it to `$\empty$` and go to 2 Neighbors.
 
+For more than three neighbors the general pattern repeats, analyse the intersections attempt to make an easy choice otherwise regress to a simpler case.
+
+With the above modifications to the vocabulary I can now introduce the SCI algorithm:
+
 1. begin with a sparse input image `$\text{I}\in\mathbb{M}_{n\times m}(\mathbb{T})$`
 2. select the tile with minimum conformity or halt (all conforming)
-3. force conformity on the tile's neighborhood
+3. force conformity(max/min) on the tile and or it's neighborhood
 4. goto 2.
+
+Specifically there are two variants of the algorithms `$\text{SCI}_{max}$` and `$\text{SCI}_{min}$`.
