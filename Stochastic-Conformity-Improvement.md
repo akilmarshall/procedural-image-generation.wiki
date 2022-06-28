@@ -4,9 +4,11 @@ This algorithm directly builds on the ideas from [MCI](https://github.com/akilma
 * maintaining a high rate of improvement over the life of the algorithm, terminating otherwise.
 
 MCI started with random images and attempted to manipulate them into better images. In retrospect beggining with a random input is not conducive to the 
-algorithms performance, instead of "building" an image it is instead "correcting" the error present in the stochastic start state.
+algorithms performance, instead of "building" an image it is instead "correcting" the error present in the stochastic start state. [introduce sparse image and undefined tiles]
 
-Stochastic Conformity Improvement (SCI) will instead initialize from a sparse image with only a few tiles defined. However, the domain of the [conformity](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms#conformity-function) function is `$\mathbb{T}$` and not `$\{\mathbb{T}\cup \empty\}$`. So I will extend the definition of the conformity function here,
+Stochastic Conformity Improvement (SCI) will instead use two distinct operations on images *expand* and *refine*. *expand* selects from the undefined tiles and makes informed decisions while *refine* select from the defined tiles and improves image fitness.
+
+initialize from a sparse image with only a few tiles defined. However, the domain of the [conformity](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms#conformity-function) function is `$\mathbb{T}$` and not `$\{\mathbb{T}\cup \empty\}$`. So I will extend the definition of the conformity function here,
 
 ```math
 \mathbb{C}^\prime(t) = 
