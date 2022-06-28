@@ -36,6 +36,12 @@ Base case
 
 #### case `$\mathcal{H}(t_{x, y})=n$`
 
+General case
+
+```math
+\mathcal{P}(t_{x,y}) = \{\}
+```
+
 ## refine
 
 Initialize from a sparse image with only a few tiles defined. However, the domain of the [conformity](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms#conformity-function) function is `$\mathbb{T}$` and not `$\{\mathbb{T}\cup \empty\}$`. So I will extend the definition of the conformity function here,
