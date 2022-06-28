@@ -69,7 +69,7 @@ Consider the dual set to `$U_\mathbb{I}$`, the defined set of tiles `$D_\mathbb{
 
 ### minimal conformity ratio
 
-A value `$\frac{|(\mathcal{H}|}{n}\in$[0, 1]$`
+A value `$\frac{|(\mathcal{H}|}{n}\in[0, 1]$`
 
 ## SCI Algorithm
 
