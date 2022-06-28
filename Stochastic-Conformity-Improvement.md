@@ -53,6 +53,15 @@ then,
 
 In the otherwise case, over the `$n$` options of `$\bigcap_{n-1}$` (1 neighbor omitted) identify the neighbor `$(t, d)$` that (maximizes/minimizes) the available tiles in the interval `$[1, |\mathbb{T}|]$`.
 
+### Conformity from potential
+
+For undefined tiles the notion of conformity comes directly from the potential function `$\mathcal{P}$`.
+
+```math
+\mathbb{C}(\empty_{x, y})=\sigma(\mathcal{P}(\empty_{x, y})).
+```
+
+(`$\sigma$` picks a tile weighted by some distribution)
 
 ## refine
 
