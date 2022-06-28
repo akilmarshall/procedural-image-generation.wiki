@@ -28,7 +28,7 @@ Each image `$\mathbb{I}$` also has an associated **neighbor** function,
 <p align = "center">Example of the neighbor function</p>
 
 that takes a tile and a direction and returns a list of the tiles seen adjacent
-in the specified direction `$\{0, 1, 2, 3\}$`.
+in the specified direction `$\mathbb{D}=\{0, 1, 2, 3\}$`.
 
 <p align="center">
 <img src=https://imgur.com/9MSJKR7.png  width="200"/>
