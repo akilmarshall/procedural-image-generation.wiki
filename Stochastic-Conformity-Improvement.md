@@ -65,7 +65,7 @@ For undefined tiles the notion of conformity comes directly from the potential f
 
 ## refine
 
-Consider the dual set to `$U$`, `$D=\{t\midt\neq \empty;t\in\mathbb{I}\}$`
+Consider the dual set to `$U$`, `$D=\{t\mid t\neq \empty;t\in\mathbb{I}\}$`
 
 ## SCI Algorithm
 
