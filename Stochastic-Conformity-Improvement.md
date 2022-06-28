@@ -14,7 +14,7 @@ Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of un
 
 ### potential function
 
-the potential function `$\mathcal{P}:\mathbb{U}\to \{t\mid t\in \cap{}_k; t\in T\}$` analyzes a tiles neighbors and returns a set containing the max/min (denoted `$\mathcal{P}_+$` and `$\mathcal{P}_-$` respectively) number of tiles that can be placed at `$(x, y)$` using as many neighbors as possible to do the inference.
+the potential function `$\mathcal{P}:\mathbb{U}\to \{t\mid t\in \bigcap{}_k; t\in T\}$` analyzes a tiles neighbors and returns a set containing the max/min (denoted `$\mathcal{P}_+$` and `$\mathcal{P}_-$` respectively) number of tiles that can be placed at `$(x, y)$` using as many neighbors as possible to do the inference.
 
 Additionally I must introduce the function `$\mathcal{H}_\mathbb{I}:\mathbb{T}\to \left\{(t_{i, j}, d)\mid i = x + 1\text{ or } i = x - 1\text{ or }j = y + 1\text{ or } j = y - 1;d\in\mathbb{D}\right\}$` that takes a tile and computes a list of it's neighbors with the direction from the neighbor's vantage (simplifies the expression of the potential function, however this is the first time another point of view has been introduced)
 
