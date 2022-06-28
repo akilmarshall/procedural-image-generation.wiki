@@ -65,7 +65,11 @@ For undefined tiles the notion of conformity comes directly from the potential f
 
 ## refine
 
-Consider the dual set to `$U$`, `$D=\{t\mid t\neq \empty;t\in\mathbb{I}\}$`
+Consider the dual set to `$U_\mathbb{I}$`, the defined set of tiles `$D_\mathbb{I}=\{t\mid t\neq \empty;t\in\mathbb{I}\}$`. Identify the tile `$t\in D_\mathbb{I}$` that has a minimal conformity ratio (ratio used to allow all tiles to equally compared).
+
+### minimal conformity ratio
+
+A value in `\frac{\mathbb{C}(\mathcal{H})}{n}\in$[0, 1]$`
 
 ## SCI Algorithm
 
