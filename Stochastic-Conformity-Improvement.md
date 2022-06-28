@@ -16,7 +16,7 @@ Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of un
 
 the potential function analyzes a tiles neighbors and returns an integer representing the max/min (denoted `$\mathcal{P}_+$` and `$\mathcal{P}_-$` respectively) number of tiles that can be placed at `$(x, y)$` using the most information possible.
 
-Additionally I must introduce the function `$\mathcal{H}_\mathbb{I}::\mathbb{T}\to \left[\mathbb{T}\times\mathbb{D}\right]$` (a crisis of notation returns a list of tiles and directions)
+Additionally I must introduce the function `$\mathcal{H}_\mathbb{I}::\mathbb{T}\to \left\{(t_{i, j}, d)\mid i = x + 1\text{ or } i = x - 1\text{ or }j = y + 1\text{ or } j = y - 1;; i,j\in\mathbb{Z}\right\}$` (a crisis of notation returns a list of tiles and directions)
 
 
 ## refine
