@@ -18,7 +18,13 @@ the potential function analyzes a tiles neighbors and returns an integer represe
 
 Additionally I must introduce the function `$\mathcal{H}_\mathbb{I}::\mathbb{T}\to \left\{(t_{i, j}, d)\mid i = x + 1\text{ or } i = x - 1\text{ or }j = y + 1\text{ or } j = y - 1;d\in\mathbb{D}\right\}$` that takes a tile and computes a list of it's neighbors with the direction from the neighbor's vantage (simplifies the expression of the potential function, however this is the first time another point of view has been introduced)
 
-#### 0 Neighbors
+#### `$\mathcal{H}(t_{x, y})=0$`
+
+```math
+\mathcal{P}(t_{x,y}) = \{\}
+```
+
+#### 1 Neighbors
 
 ```math
 \mathcal{P}(t_{x,y}) = \{\}
