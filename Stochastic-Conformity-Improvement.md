@@ -6,7 +6,7 @@ This algorithm directly builds on the ideas from [MCI](https://github.com/akilma
 MCI started with random images and attempted to manipulate them into better images. In retrospect beginning with a random input is not conducive to the 
 algorithms performance, instead of "building" an image it is instead "correcting" the error present in the stochastic start state. [introduce sparse image and undefined tiles]
 
-Stochastic Conformity Improvement (SCI) will instead use two distinct operations on images **expand** and **refine**. **expand** selects from the undefined tiles and makes informed decisions while **refine** select from the defined tiles and improves image fitness.
+Stochastic Conformity Improvement (SCI) will instead use two distinct operations on images **expand** and **refine**. expand selects from the undefined tiles and makes informed decisions while refine select from the defined tiles and improves image fitness.
 
 ## expand
 
