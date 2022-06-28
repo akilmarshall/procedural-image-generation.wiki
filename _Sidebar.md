@@ -17,3 +17,4 @@
     * [MutateImprove](https://github.com/akilmarshall/procedural-image-generation/wiki/MutateEvolve#mutateimprove)
   * [Minimum Conformity Improvement](https://github.com/akilmarshall/procedural-image-generation/wiki/Minimum-Conformity-Improvement)
     * [Termination](https://github.com/akilmarshall/procedural-image-generation/wiki/Minimum-Conformity-Improvement#termination)
+  * [Stochastic Conformity Improvement](https://github.com/akilmarshall/procedural-image-generation/wiki/Stochastic-Conformity-Improvement)
