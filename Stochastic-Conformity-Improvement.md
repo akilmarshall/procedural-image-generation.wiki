@@ -10,7 +10,9 @@ Stochastic Conformity Improvement (SCI) will instead use two distinct operations
 
 ## expand
 
-Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`. `$\mathbb{U}$` can be ordered with the function potential function `$\mathcal{P}(t_{x, y})$`.
+Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`. The goal of the expand operation is to identify
+
+`$\mathbb{U}$` can be ordered with the function potential function `$\mathcal{P}(t_{x, y})$`.
 
 ### potential function
 
@@ -55,6 +57,8 @@ In the otherwise case, over the `$n$` options of `$\bigcap_{n-1}$` (1 neighbor o
 
 
 ## refine
+
+---
 
 Initialize from a sparse image with only a few tiles defined. However, the domain of the [conformity](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms#conformity-function) function is `$\mathbb{T}$` and not `$\{\mathbb{T}\cup \empty\}$`. So I will extend the definition of the conformity function here,
 
