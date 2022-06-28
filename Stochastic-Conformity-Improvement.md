@@ -10,7 +10,7 @@ Stochastic Conformity Improvement (SCI) will instead use two distinct operations
 
 ## expand
 
-Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`
+Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`. Expand selects from this set the tile that minimizes 
 
 ## refine
 
