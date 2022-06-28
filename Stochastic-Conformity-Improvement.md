@@ -40,15 +40,18 @@ General case. Let
 ```math
 \bigcap_n=\bigcap_{\mathcal{H}(t_{x, y})} \mathcal{N}(t, d)
 ```
-if `$\bigcap_n$` is nonempty 
+then, 
 
 ```math
 \mathcal{P}(t_{x,y}) = 
 \begin{cases}
 \bigcap_n &\text{if } \bigcap_n \neq \empty \\
 \bigcap_{n-1} &\text{otherwise}
-\end{cases}
+\end{cases}.
 ```
+
+In the otherwise case, over the `$n$` options of `$\bigcap_{n-1}$` (1 neighbor omitted) identify the neighbor `$(t, d)$` that (maximizes/minimizes) the available tiles in the interval `$[1, |\mathbb{T}|]$`.
+
 
 ## refine
 
