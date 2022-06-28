@@ -26,7 +26,7 @@ initialize from a sparse image with only a few tiles defined. However, the domai
 
 (For convenience `$\mathbb{C}^\prime$` will be referred to as `$\mathbb{C}$` for the rest of this page)
 
-The image of `$\mathbb{C}$` is now `$\{\{0, 1, 2, 3, 4\}\cup \empty\}$`
+The image of `$\mathbb{C}$` is now `$\{0, 1, 2, 3, 4\}\cup \empty$`
 
 Previously it was a natural notion to force conformity from a tile to it's neighborhood; from that tile's neighbor function simply pick new neighbors from the correct pool. However now that each tile location may or may not be defined it is not so obvious.
 
