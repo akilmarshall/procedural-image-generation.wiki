@@ -65,9 +65,9 @@ For undefined tiles the notion of conformity comes directly from the potential f
 
 ## refine
 
-Consider the dual set to `$U_\mathbb{I}$`, the defined set of tiles `$D_\mathbb{I}=\{t\mid t\neq \empty;t\in\mathbb{I}\}$`. Identify the tile `$t\in D_\mathbb{I}$` that has a minimal conformity ratio (ratio used to allow all tiles to equally compared).
+Consider the dual set to `$U_\mathbb{I}$`, the defined set of tiles `$D_\mathbb{I}=\{t\mid t\neq \empty;t\in\mathbb{I}\}$`. Identify the tile `$t\in D_\mathbb{I}$` that has a minimal conformity ratio (ratio used to allow all tiles to equally compared). That tile is made to conform to it's local conditions, improving the fitness of the image `$\mathcal{Fit}(\mathbb{I})$`
 
-### minimal conformity ratio
+### conformity ratio
 
 A value `$\frac{\mathbb{C}(t_{i,j})}{|\mathcal{H}(t_{i, j})|}\in[0, 1]$`
 
