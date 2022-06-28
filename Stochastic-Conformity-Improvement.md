@@ -11,10 +11,14 @@ Stochastic Conformity Improvement (SCI) will instead initialize from a sparse im
 ```math
 \mathbb{C}^\prime(t) = 
 \begin{cases}
-\mathbb{C}(t) &\text{if }t\int\mathbb{T} \\
-0 & \text{otherwise}
-\end{cases}
+\mathbb{C}(t) &\text{if }t\in\mathbb{T} \\
+\empty & \text{otherwise}
+\end{cases}.
 ```
+
+(For convenience `$\mathbb{C}^\prime$` will be referred to as `$\mathbb{C}$` for the rest of this page)
+
+Previously it was a natural notion to force conformity from a tile to it's neighborhood; from that tile's neighbor function simply pick new neighbors from the correct pool. However now that each tile location may or may not be defined it is not so obvious.
 
 1. begin with a sparse input image `$\text{I}\in\mathbb{M}_{n\times m}(\mathbb{T})$`
 2. select the tile with minimum conformity or halt (all conforming)
