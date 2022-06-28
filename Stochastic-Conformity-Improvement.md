@@ -22,17 +22,30 @@ Previously it was a natural notion to force conformity from a tile to it's neigh
 
 When a tile is undefined in `$\{0, 1, 2, 3, 4\}$` of it's neighbor's will be defined, let us examine each case:
 
-### 0 Neighbors defined
+### 0 Neighbors
 
 Nothing should happen the algorithm has no information and shall not make a purely stochastic action.
 
-### 1 Neighbor defined
+### 1 Neighbor
 
-Set the tile from a stochastic choice from the defined neighbor.
+Set the tile `$t$` from a stochastic choice from the defined neighbor.
 
 ```python
 t = choice(nids(nid, d))
 ```
+
+### 2 Neighbors
+
+For two neighbors `$(n_a, d_a)$` and `$(n_b, d_b)$` (their id and direction towards the undefined tile), compute their intersection `$\mathcal{N}(n_a, d_a)\cap \mathcal{N}(n_b, d_b)$`. If it is non empty define `$t$` randomly from the intersection, otherwise one of two actions are to be taken:
+
+1. Set the neighbor with the smaller choice pool to `$\empty$` go to 1 Neighbor
+2. Set the neighbor with the larger choice pool to `$\empty$` go to 1 Neighbor
+
+At the time of writing I am unsure which is the better choice to make and thus it is now a hyper parameter.
+
+### 3 Neighbors
+
+For three neighbors `$(n_a, d_a), (n_b, d_b), (n_c, d_c)$` compute the intersection `$\mathcal{N}(n_a, d_a)\cap \mathcal{N}(n_b, d_b)\cap \mathcal{N}(n_c, d_c)$`. If it is non empty define `$t$` randomly from the intersection, otherwise check if the intersection of any two neighbors is nonzero (of the choices pick the the pair with the maximum or minimum choices?) set the excluded neighbor to `$\empty$` and go to 2 Neighbor if no such pair exists choose the neighbor with the (least/most) choices and set it to `$\empty$` and go to 2 Neighbors.
 
 1. begin with a sparse input image `$\text{I}\in\mathbb{M}_{n\times m}(\mathbb{T})$`
 2. select the tile with minimum conformity or halt (all conforming)
