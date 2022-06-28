@@ -11,7 +11,7 @@ Stochastic Conformity Improvement (SCI) will instead initialize from a sparse im
 ```math
 \mathbb{C}^\prime(t) = 
 \begin{cases}
-\mathbb{C}(t) &\text{if }t\in\mathbb{T} \\
+\mathbb{C}(t) &\text{if }t\in\mathbb{T}, \\
 \empty & \text{otherwise}
 \end{cases}.
 ```
