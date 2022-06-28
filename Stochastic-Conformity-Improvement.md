@@ -36,10 +36,18 @@ Base case
 
 #### case `$|\mathcal{H}(t_{x, y})|=n$`
 
-General case. Let `$\bigcap_n=\bigcap_{\mathcal{H}(t_{x, y})} \mathcal{N}(t, d)$`
+General case. Let 
+```math
+\bigcap_n=\bigcap_{\mathcal{H}(t_{x, y})} \mathcal{N}(t, d)
+```
+if `$\bigcap_n$` is nonempty 
 
 ```math
-\mathcal{P}(t_{x,y}) = \{\}
+\mathcal{P}(t_{x,y}) = 
+\begin{cases}
+\bigcap_n &\text{if } \bigcap_n \neq \empty \\
+\bigcap_{n-1} &\text{otherwise}
+\end{cases}
 ```
 
 ## refine
