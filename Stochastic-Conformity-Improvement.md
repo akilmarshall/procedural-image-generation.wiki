@@ -40,6 +40,7 @@ General case. Let
 ```math
 \bigcap_n=\bigcap_{\mathcal{H}(t_{x, y})} \mathcal{N}(t, d)
 ```
+
 then, 
 
 ```math
