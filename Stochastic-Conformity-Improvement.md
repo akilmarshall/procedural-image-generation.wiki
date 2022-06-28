@@ -10,7 +10,7 @@ Stochastic Conformity Improvement (SCI) will instead use two distinct operations
 
 ## expand
 
-Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`. `$\mathbb{U}$` can be ordered with the function `$\mathcal{p}_\mathbb{I}(t_{x, y})$`
+Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`. `$\mathbb{U}$` can be ordered with the function potential function `$\mathcal{p}(t_{x, y})$`, at a high level the potential function analyzes a tiles neighbors and returns an integer representing the max/min (denoted `$\mathcal{p}_+$` and `$\mathcal{p}_-$` respectively) number of tiles that can be placed at `$(x, y)$` using the most information possible.
 
 ## refine
 
