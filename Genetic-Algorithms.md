@@ -2,7 +2,7 @@ See the [wikipedia](https://en.wikipedia.org/wiki/Genetic_algorithm) page for ba
 I believe that GA maybe an applicable technique for procedural image generation with TIS if images are considered individuals and fitness is an individuals
 conformity to a particular neighbor functions.
 
-Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitness function `$\mathcal{Fit}::\text{I}\to\mathbb{R}_{\geq0}$`
+Some individual I, `$\text{I}=\mathcal{M}_{n\times m}(\mathbb{T})$` and the fitness function `$\mathcal{Fit}:\text{I}\to\mathbb{R}_{\geq0}$`
 ```math
 \mathcal{Fit}(\text{I})=\sum_{i, j}^{n, m}{\mathbb{C}_{\mathcal{N}}(I_{i, j})}.
 ```
