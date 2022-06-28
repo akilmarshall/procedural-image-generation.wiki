@@ -56,4 +56,4 @@ With the above modifications to the vocabulary I can now introduce the SCI algor
 3. force conformity(max/min) on the tile and or it's neighborhood
 4. goto 2.
 
-Specifically there are two variants of the algorithms `$\text{SCI}_{max}$` and `$\text{SCI}_{min}$`.
+Specifically there are two variants of the algorithms `$\text{SCI}_{\text{max}}$` and `$\text{SCI}_{\text{min}}$`.
