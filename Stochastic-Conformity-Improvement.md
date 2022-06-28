@@ -73,4 +73,4 @@ With expand and refine defined the SCI algorithm can now be described:
 2. expand and refine `$I$`
 3. if expand or refine took an action go to 2
 
-Specifically there are two variants of the algorithm `$\text{SCI}_{\text{max}}$` and `$\text{SCI}_{\text{min}}$`, in which the maximum or minimum 
+Specifically there are two variants of the algorithm `$\text{SCI}_{\text{max}}$` and `$\text{SCI}_{\text{min}}$`, in which the maximum or minimum potential `$\mathcal{P}$` in the expand and refine operations.
