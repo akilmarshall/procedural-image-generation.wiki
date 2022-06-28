@@ -10,6 +10,8 @@ Stochastic Conformity Improvement (SCI) will instead use two distinct operations
 
 ## expand
 
+Consider the set `$U_\mathbb{I}=\{t_{x,y}\mid t=\empty, t\in\mathbb{I}\}$` of undefined tiles in `$\mathbb{I}$`
+
 ## refine
 
 initialize from a sparse image with only a few tiles defined. However, the domain of the [conformity](https://github.com/akilmarshall/procedural-image-generation/wiki/Genetic-Algorithms#conformity-function) function is `$\mathbb{T}$` and not `$\{\mathbb{T}\cup \empty\}$`. So I will extend the definition of the conformity function here,
@@ -56,6 +58,8 @@ At the time of writing I am unsure which is the better choice to make and thus i
 For three neighbors `$(n_a, d_a), (n_b, d_b), (n_c, d_c)$` compute the intersection `$\mathcal{N}(n_a, d_a)\cap \mathcal{N}(n_b, d_b)\cap \mathcal{N}(n_c, d_c)$`. If it is non empty define `$t$` randomly from the intersection, otherwise check if the intersection of any two neighbors is nonzero (of the choices pick the the pair with the maximum or minimum choices?) set the excluded neighbor to `$\empty$` and go to 2 Neighbor if no such pair exists choose the neighbor with the (least/most) choices and set it to `$\empty$` and go to 2 Neighbors.
 
 For more than three neighbors the general pattern repeats, analyse the intersections attempt to make an easy choice otherwise regress to a simpler case.
+
+## 
 
 With the above modifications to the vocabulary I can now introduce the SCI algorithm:
 
